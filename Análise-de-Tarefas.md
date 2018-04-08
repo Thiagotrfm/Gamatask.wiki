@@ -75,3 +75,10 @@ Além do brainstorm de cenário de tarefas, foram realizadas observações conte
     * Conexão com a internet instável ou inexistente  
     * Poucos ambientes dedicados aos estudos individuais  
     * Distrações constantes  
+  
+  
+# 4. Referências  
+  
+¹ BIAS, R. G.; MAYHEW, D. J. (EDS.). **Cost-justifying usability: an update for an Internet age**. 2nd ed ed. Amsterdam ; Boston: Morgan Kaufman, 2005.  
+  
+² MAYHEW, D. J. **The Usability Engineering Lifecycle: A Practitioner’s Handbook for User Interface Design**. 1st. ed. San Francisco, CA, USA: Morgan Kaufmann Publishers Inc., 1999. 
