@@ -10,24 +10,29 @@ O brainstorm de cenário de tarefas foi selecionado pois, segundo Mayhew², este
   
 Além do brainstorm de cenário de tarefas, foram realizadas observações contextuais e entrevistas, atividade recomendada por Mayhew que poderia ser executada pela equipe de desenvolvimento dada a proximidade da mesma com o ambiente dos usuários alvo do sistema.   
   
+  
 ## 2. Brainstorm de Cenários de Tarefas  
   
 * Prova chegando - Lucas:  
     * Resumo da tarefa: Definir um horário diário para estudo da matéria, sem distinguir o conteúdo específico de cada dia, ou separar a tarefa em etapas. Lucas irá criar uma única tarefa que se repetirá até a data da prova
     * Passo a passo: Definir data final da atividade (dia da prova) -> Definir atividade como diária  
   
+  
 * Prova chegando - Valentina:
     * Resumo da tarefa: Definir várias tarefas de estudo até chegar o dia da prova, focando em conteúdos específicos e listas de exercícios  
     * Passo a passo: Anota dia da prova -> Verifica o dia da prova -> Verifica quanto tempo tem disponível para estudar -> Verifica os tópicos necessários para a prova -> Divide o tempo restante de estudo para os tópicos -> Segue o planejamento  
+  
   
 * Trabalho a ser entregue - Lucas:  
     * Resumo da tarefa: Organizar um cronograma para finalização de atividades  
     * Passo a passo: Verifica atividades pendentes -> Analisa o dia da entrega do trabalho -> Dividir as atividades durante os dias disponíveis -> Seguir o cronograma definido  
   
+  
 * Trabalho a ser entregue - Valentina:
     * Resumo da tarefa: Entregar o trabalho  
     * Passo a passo: Anota o dia de entrega do trabalho -> Verifica o tempo disponível -> Planeja um cronograma (Opcional) -> Realiza o trabalho durante o tempo disponível -> Na véspera é feita uma revisão -> Trabalho entregue  
-
+  
+  
 ## 3. Observações Contextuais e Entrevistas  
   
 * Identificar os principais objetos ou artefatos de trabalho:  
@@ -36,6 +41,7 @@ Além do brainstorm de cenário de tarefas, foram realizadas observações conte
     * Trabalhos (relatórios, artigos);  
     * Projetos;  
     * Anotações.  
+  
 * Coletar cenários:  
     * Pessoa 1 - Engenharia de Software:  
         * Tarefa: estudar para prova  
@@ -44,3 +50,28 @@ Além do brainstorm de cenário de tarefas, foram realizadas observações conte
             * Erros, comentários e melhorias:  
                 * Outras disciplinas podem atrapalhar o processo, pois eles também exigem tempo  
                 * Procrastinação  
+        * Tarefa: realizar trabalho  
+            * Motivação: O tema ser interessante; caso em grupo, as outras pessoas que estão envolvidas  
+            * Passo a passo: Criar uma equipe (Em caso de projeto em grupo) -> Estabelecer a comunicação e ferramentas -> Criar um planejamento (Tarefas e reuniões) -> Trabalhar, gerenciar e verificar progresso ->  Entregar  
+            * Erros, comentários e melhorias:  
+                * Outras disciplinas podem atrapalhar o processo, pois eles também exigem tempo  
+                * Procrastinação  
+                * Deveria dividir a tarefa em períodos menores ao invés de focar grandes períodos de tempo  
+  
+  
+    * Pessoa 2 - Engenharia Aeroespacial:  
+        * Tarefa: Estudar para a prova  
+            * Motivação: Aprender o conteúdo  
+            * Passo a passo: Anota as principais coisas que o professor disse -> Estuda as anotações e livros -> Exercícios -> Prova  
+            * Erros, comentários e melhorias:  
+                * Ele poderia ser mais organizado, distribuindo o tempo entre as matérias, pois algumas há um foco maior do que outras  
+  
+  
+* Verificar problemas, gargalos e oportunidades de melhoria:  
+    * Procrastinação por parte do usuário  
+  
+  
+* Obter informações sobre o ambiente de trabalho:  
+    * Conexão com a internet instável ou inexistente  
+    * Poucos ambientes dedicados aos estudos individuais  
+    * Distrações constantes  
