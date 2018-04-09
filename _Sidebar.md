@@ -12,5 +12,5 @@
   
 ### Documentos Gerais  
   
-[Visão]()  
+[Visão](https://github.com/Thiagotrfm/Gamatask/wiki/Vis%C3%A3o-Geral)  
 [Guia de Estilo]()
