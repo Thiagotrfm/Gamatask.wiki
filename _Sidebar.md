@@ -1,10 +1,16 @@
 ### 1. Análise de Requisitos  
   
-[Visão]()  
 [Perfis de Usuário]()  
-[Análise de Tarefas]()  
-[Restições da Plataforma]()
+[Análise de Tarefas](https://github.com/Thiagotrfm/Gamatask/wiki/An%C3%A1lise-de-Tarefas)  
+[Restições da Plataforma](https://github.com/Thiagotrfm/Gamatask/wiki/Restri%C3%A7%C3%B5es-da-Plataforma)
   
 ---  
   
 ### 2. Design, Desenvolvimento e Testes  
+  
+---  
+  
+### Documentos Gerais  
+  
+[Visão]()  
+[Guia de Estilo]()
