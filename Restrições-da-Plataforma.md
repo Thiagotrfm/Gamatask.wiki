@@ -18,7 +18,7 @@ Pensando nas restrições do ambiente dos usuários, tais como a falta de uma co
     * Logo, smartphones em primeiro lugar e depois dispositivos desktop. 
    
 * Supõe-se que os sistemas que utilizarão o sistema possuem baixo desempenho e uma conexão com a internet que não é de qualidade (Em questões de estabilidade e taxa de download/upload)  
-    * Como framework CSS, foi escolhido o Miligram (https://milligram.io/). Esse framework possui a maioria das funcionalidades CSS desejadas para o sistema, tais como botões e responsividade, além de ser extremamente leve para ser carregado em um dispositivo com baixo desempenho e conexão ruim com a internet.  
+    * Como framework CSS, foi escolhido o [Miligram](https://milligram.io/). Esse framework possui a maioria das funcionalidades CSS desejadas para o sistema, tais como botões e responsividade, além de ser extremamente leve para ser carregado em um dispositivo com baixo desempenho e conexão ruim com a internet.  
     * Não é necessário a instalação do framework pelo usuário, já que ele é carregado juntamente com o HTML do sistema.  
   
 ## 4. Requisitos da Plataforma  
