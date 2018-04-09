@@ -65,4 +65,12 @@ De um modo geral, essa população possui um cotidiano agitado e atarefado, não
   
 Os usuários são estudantes universitários que possuem um cotidiano movido pelas atividades referentes a seus cursos, entre elas estudar as diferentes matérias, executar projetos, realizar pesquisas, etc.  
   
-Em meio a essa quantidade de tarefas, organizar tempo e objetivos pode se tornar um desafio. A utilização de um sistema que requer uma alta curva de aprendizado se torna algo proibitivo nessas condições. Aos usuários deve ser oferecido um sistema simples e de fácil compreensão, que se encaixe com facilidade nas atividades cotidianas dos mesmos.
+Em meio a essa quantidade de tarefas, organizar tempo e objetivos pode se tornar um desafio. A utilização de um sistema que requer uma alta curva de aprendizado se torna algo proibitivo nessas condições. Aos usuários deve ser oferecido um sistema simples e de fácil compreensão, que se encaixe com facilidade nas atividades cotidianas dos mesmos.  
+  
+### 3.4. Perfil dos Envolvidos  
+  
+#### 3.4.1.Equipe de Desenvolvimento  
+  
+| Ítem   | Descrição   |  
+| :----: | :---------: |
+| Representantes | Leonardo Sagmeister de Melo; <br> Matheus de Oliveira Silva; <br> Thiago Rafael Felix Moreira. |
