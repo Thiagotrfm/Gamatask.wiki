@@ -71,6 +71,96 @@ Em meio a essa quantidade de tarefas, organizar tempo e objetivos pode se tornar
   
 #### 3.4.1.Equipe de Desenvolvimento  
   
-| Ítem   | Descrição   |  
-| :----: | :---------: |
-| Representantes | Leonardo Sagmeister de Melo; <br> Matheus de Oliveira Silva; <br> Thiago Rafael Felix Moreira. |
+| Ítem   | Descrição |  
+| :----: | :-------: |
+| **Representantes** | Leonardo Sagmeister de Melo; <br> Matheus de Oliveira Silva; <br> Thiago Rafael Felix Moreira. |  
+| **Descrição** | Os alunos da disciplina de Tópicos Especiais em Engenharia de Software irão gerenciar e desenvolver o sistema |  
+| **Tipo** | Desenvolvedores e estudantes de Tópicos Especiais em Engenharia de Software |  
+| **Responsabilidades** | Planejar, gerenciar e desenvolver o sistema | . 
+| **Critérios de Sucesso** | Entrega de um produto de software bem planejado e documentado, que satisfaça a todos os critérios e requisitos estabelecidos. |  
+| **Envolvimento** | Alto |  
+  
+#### 3.4.2. Professor  
+  
+| Ítem  | Descrição |  
+| :---: | :-------: |  
+| **Representantes** | André Barros de Sales |  
+| **Descrição** | Professor da disciplina de Tópicos Especiais em Engenharia de Software da UnB/FGA |  
+| **Tipo** | Professor |  
+| **Responsabilidades** | Orientar os alunos durante a execução do projeto e avaliar as entregas do mesmo |  
+| **Envolvimento** | Médio |  
+  
+### 3.5. Perfil dos Usuários  
+  
+| Ítem  | Descrição |  
+| :---: | :-------: |  
+| **Representantes** | Estudantes universitários da UnB/FGA interessados em uma forma de otimizar sua organização diária |  
+| **Descrição** | Estudantes universitários que busquem maior organização em seu cotidiano e possuam uma forma de acessar uma plataforma web via navegador |  
+| **Tipo** | Usuário |  
+| **Responsabilidades** | Utilizar o sistema |  
+| **Critérios de Sucesso** | Utilizar o sistema com satisfação |  
+  
+### 3.6. Principais Necessidades do Usuário  
+  
+| Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |  
+| :---------: | :--------: | :---------: | :-----------: | :--------------: |  
+| Gerenciamento de Atividades | Alta | Proporcionar uma forma eficaz de organizar e gerenciar atividades | Anotações físicas, planilhas, e aplicativos mobile | Sistema web responsivo que proporcione uma forma simples e eficaz de registrar e gerenciar atividades |  
+| Interação Humano-Computador | Alta | Tornar a aplicação intuitiva e de fácil utilização por novos usuários, de forma a se integrar facilmente ao cotidiano dos mesmos | Aplicativos com interfaces confusas, poluídas e de utilização não intuitiva | Sistema web responsivo que busque atingir uma lista de objetivos de usabilidade pré definidos |  
+| Gamificação | Média | Aumentar o engajamento dos usuários com o sistema | Aplicativos com princípios básicos de gamificação | Sistema web responsivo que busque atingir objetivos de gamificação utilizando diferentes estratégias |  
+  
+## 4. Sistemas Atuais  
+  
+O Habitica é um aplicativo para smartphones com uma proposta semelhante de TO-DO Lists gamificados. Ele cria um personagem customizável para o usuário, e possibilita ao mesmo criar e editar tarefas, atividades e hábitos, assim como registrar sua execução. A partir de um estudo deste aplicativo e outros existentes, serão desenvolvidos requisitos e metas de usabilidade para o sistema Gamatask.  
+  
+## 5. Visão Geral do Produto  
+  
+### 5.1. Perspectiva do Produto  
+  
+Tendo como objetivo fornecer aos estudantes interessados uma forma simples e eficiente de organizar suas diversas atividades e tarefas, o sistema Gamatask será um sistema web responsivo, que pode ser acessado tanto por navegadores em tablets e smartphones, quanto por navegadores em notebooks ou outros computadores.  
+  
+O sistema irá permitir que o usuário registre novas tarefas e determine se elas são de realização diária ou única; se possuem uma data limite; seu nível de dificuldade; seu nível de importância; entre outras configurações.  
+  
+### 5.2. Funcionalidades do Produto  
+  
+#### 5.2.1. Registrar Atividade  
+  
+O sistema irá permitir ao usuário a realização de registro de novas atividades. A partir da seção de registro de atividades, o usuário será capaz de definir o nome da atividade, seu tipo (i.e. realização única, realização contínua ou diária), seu nível de importância, seu nível de dificuldade, sua data limite, caso possua, e determinar uma lista de subtarefas, caso seja necessário. Desta forma, o usuário poderá manter o controle de quais atividades que deve executar.  
+  
+#### 5.2.2. Editar Atividade  
+  
+Após uma atividade ter sido efetivamente registrada no sistema, será possível editar suas informações a qualquer momento, por meio de uma página de edição. Todos os dados definidos quando a atividade tiver sido registrada podem ser alterados. A atividade pode também ser deletada. Desta forma, caso haja alguma mudança nas atividades já registradas, elas podem ser refletidas na aplicação.  
+  
+#### 5.2.3. Registrar Atividade  
+  
+O usuário será capaz de registrar a execução de uma dada atividade. Desta forma, será possível acompanhar quais atividades o usuário já executou, quais faltam ser executadas, quais estão atrasadas, e o progresso de atividades que possuam subtarefas. Isto possibilitará também a criação de relatórios a serem apresentados ao usuário.  
+  
+#### 5.2.4. Configurar Sistema  
+  
+O usuário será capaz de realizar certas configurações do sistema, tais como a aparência do mesmo. Desta forma, o usuário terá maior controle sobre a utilização do aplicativo, podendo utilizá-lo da forma que achar mais conveniente.  
+  
+#### 5.2.5. Visualizar Dados de Gamificação  
+  
+O sistema será desenvolvido com objetivos e técnicas de gamificação. Para o usuário, isso será apresentado como a evolução de uma personagem que o representará em um mundo fictício. Os dados referentes à evolução desta personagem, que estarão diretamente ligados ao progresso do usuário em suas atividades, poderão ser observados em uma área específica.  
+  
+## 6. Restrições  
+  
+* O sistema irá possuir suporte apenas para a língua portuguesa (Brasil);  
+* O sistema será desenvolvido para uso em território nacional brasileiro;  
+* O sistema irá exigir conexão com a internet;  
+* O sistema poderá ser utilizado em ambientes que possuam conexão limitada com a internet.  
+  
+## 7. Alcance de Qualidade  
+  
+A seguir são apresentados os principais alcances de qualidade do sistema, que não são apresentados na seção de características do produto.  
+  
+### 7.1. Disponibilidade  
+  
+O sistema deve estar disponível para uso, contanto que haja conexão com a internet e seja utilizado um navegador instalado em um aparelho que atenda aos requisitos básicos (sistemas operacionais: iOS 10.0 ou superior; Android 4.4 ou superior; Windows 7 ou superior; Yosemite OS 10.0 ou superior; Base Debian 8 ou superior).  
+  
+### 7.2. Usabilidade  
+  
+O sistema deve ser de utilização fácil e intuitiva. Ele não deve exigir um alto nível de aprendizagem por parte do usuário e deve se integrar facilmente ao cotidiano do mesmo.  
+  
+### 7.3. Disponibilidade  
+  
+O sistema deve ser capaz de completar as operações CRUD das tarefas em no máximo 500 ms.  
