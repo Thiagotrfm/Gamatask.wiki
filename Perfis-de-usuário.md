@@ -61,17 +61,34 @@ Dados para os cenários:
 * Todos são igualmente importantes? Os grupos iniciais possuem maior importância, pois representam as duas principais hipóteses, e que mais se beneficiariam com o uso do sistema.
 
 ### 3.5 Construindo personas
+A partir do modelo disponibilizado pelo U.S. Department of Health & Human Services³, construímos as seguintes personas:
 
-|Persona|Estudante de engenharia de software|
+|Persona|Estudante de Engenharia de Software|
 |---|---|
 |Foto|![]()|
-|Nome|Valentina Enzo|
+|Nome|Valentina Enzo| 
 |Responsabilidade|Estudante do curso de engenharia de software|
 |Dados Gerais|22 anos, solteira, mora com os pais e é estagiária na BadCode Inc. Está no 8º semestre|
 |Objetivos e tarefas|Valentina está quase chegando à formatura e está matriculada em 5 disciplinas, além do estágio. Todas as disciplinas possuem projetos que precisam ser desenvolvidos durante o semestre e necessitam de  um acompanhamento constante. Para isso, ela realiza: Desenvolvimento de um software privado; Evolução e manutenção de um software livre; Análise de um processo de desenvolvimento de software; Planejamento e organização das atividades do estágio|
 |Ambiente|Possui bastante familiaridade com computadores e desenvolvimento de sistemas para esses computadores. Geralmente possui acesso à internet em casa e na universidade. Fica na frente do computador por mais de 3 horas por dia|
 |Frase principal|"Vocês estão atrasados!"|
 
+|Persona|Estudante de Engenharia de Energia|
+|---|---|
+|Foto|![]()|
+|Nome|Lucas Enzo|
+|Responsabilidade|Estudante do curso de engenharia de energia|
+|Dados Gerais|19 anos, namorando, mora com os pais e é monitor de Engenharia e Ambiente. Está no 3º semestre|
+|Objetivos e tarefas|Lucas está na faculdade há pouco tempo, e ainda está se adaptando à mudança do ensino médio para a universidade. Está matriculado em 5 disciplinas, sendo seu objetivo principal é alcançar a melhor nota possível, mesmo que ele não se dedique tanto para isso. Por este motivo, ele sente necessidade de organizar seus estudos de forma eficaz: Estudos preparatórios para provas; Planejamento e execução de monitorias|
+|Ambiente|Está bem familiarizado com equipamentos como computadores e consoles, já que passou boa parte do Ensino Médio jogando neles. Passa boa parte do dia na frente do computador realizando coisas e faculdade mas principalmente se entretendo com vídeos no VocêTubo|
+|Frase principal|"Engenharia de software nem é engenharia!"|
+
 ## 4. Referências bibliográficas
 
 ¹ **Mulheres são maioria entre universitários, revela o Censo**. Ministério da Educação. Disponível  em: http://portal.mec.gov.br/ultimas-noticias/212-educacao-superior-1690610854/16227-mulheres-sao-maioria-entre-os-universitarios-revela-o-censo. Acesso em: 12/março/2018.
+
+² **Ensino superior tem 8,05 milhões de alunos matriculados em 2016**. Governo do Brasil. Disponível em: http://www.brasil.gov.br/educacao/2017/08/ensino-superior-tem-8-05-milhoes-de-alunos-matriculados-em-2016. Acesso em: 12/março/18.
+
+³ **Personas**.  U.S. Department of Health & Human Services. Disponível em: https://www.usability.gov/how-to-and-tools/methods/personas.html. Acesso em: 14/março/18.
+
+⁴ **Engaging Personas and Narrative Scenarios**. Nielsen, Lene. 2004. 358f. Dissertação de PhD - Copenhagen Business School, Copenhagen, 2004.
