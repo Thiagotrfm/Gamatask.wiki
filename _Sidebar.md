@@ -1,7 +1,7 @@
 ### Documentos Gerais  
   
 - [Visão](https://github.com/Thiagotrfm/Gamatask/wiki/Vis%C3%A3o-Geral)  
-- [Guia de Estilo]()
+- [Guia de Estilo](https://github.com/Thiagotrfm/Gamatask/wiki/Guia-de-Estilo)
 
 ---
 
