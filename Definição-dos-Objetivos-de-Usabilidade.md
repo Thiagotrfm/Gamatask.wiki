@@ -29,7 +29,7 @@ A satisfação do usuário pode ser um critério quantitativo.
 
 ## Goal-question-metric
 
-O GQM é praticado para a obtenção de o quê deverá ser medido, auxiliando na escolha dos objetivos mais importantes ou quais conhecimentos de usabilidade medir. Basicamente, a abordagem define o objetivo primeiro, originando perguntas a serem respondidas por meio das métricas definidas. O GQM é um modelo genérico que pode ser utilizado em várias áreas de medição, como propósito, objeto, problemas, pontos de vista, e vários outros.
+O GQM é praticado para a obtenção de o quê deverá ser medido, auxiliando na escolha dos objetivos mais importantes ou quais conhecimentos de usabilidade medir. Basicamente, a abordagem define o objetivo primeiro, originando perguntas a serem respondidas por meio das métricas definidas. O GQM é um modelo genérico que pode ser utilizado em várias áreas de medição, como propósito, objeto, problemas, pontos de vista, e vários outros¹. O estudo mostra como o GQM pode ser utilizado para desenvolver métricas de usabilidade².
  
 |Goals|
 |---|
@@ -102,4 +102,5 @@ O GQM é praticado para a obtenção de o quê deverá ser medido, auxiliando na
 |Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisfaçãar o valor SFI obtido.|
 |Meta|Fazer com que SFI seja de, no mínimo, 4 pontos. SFI = 1 a 5, onde: 5 é completamente satisfeito e 1 é completamente insatisfeito.|
 
-**Usability Metric for Mobile Application: A Goal Question Metric (GQM) Approach**. Hussain, Azham. Ferneley, Elaine. University of Salford, United Kingdom. 2008.
+**¹ Usability Metric for Mobile Application: A Goal Question Metric (GQM) Approach**. Hussain, Azham. Ferneley, Elaine. University of Salford, United Kingdom. 2008.
+**²Extension of Pacmad model for usability evaluation metrics using goal question metrics (GQM) approach**. Ashraf, Saleh. Roesnita, Binti Isamil. Norasikin, Binti Fabil. Universiti Sains Isalm Malaysia. 2015.
