@@ -57,4 +57,49 @@ O GQM é praticado para a obtenção de o quê deverá ser medido, auxiliando na
 |Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisar o valor E obtido.|
 |Meta|A meta é que a atividade seja realizada de maneira mais rápida no sistema; **E > 1**: A atividade é realizada mais rapidamente no sistema; **E = 1**: A atividade tem o mesmo tempo de execução no sistema e no “mundo real”; **E < 1**: A atividade é realizada mais rapidamente no “mundo real”.|
 
+|Q02M01|Taxa de casos de usos do CRUD de tarefas que são realizados em até 2 telas|
+|---|---|
+|Objetivo da medição|Conhecer a porcentagem de casos de usos relacionados ao CRUD de tarefas que são realizados em até 2 telas.|
+|Fórmula da obtenção|**TCT = CT2t/CT**. Onde: TCT é a taxa de casos de usos do CRUD de tarefas que são realizados em até 2 telas; CT2t é o número de casos de usos do CRUD de tarefas que são realizados em até 2 telas; CT é o número total de casos de usos do CRUD de tarefas.|
+|Escala de medição|Racional|
+|Coleta|**Responsável**: Equipe de design; **Procedimentos**: Contagem dos casos de uso relacionados ao CRUD de tarefas; Contagem do número de telas necessárias para a realização de cada UC do CRUD de tarefas.|
+|Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisar o valor TCT obtido.|
+|Meta|Fazer com que 80% dos UC relacionados ao CRUD de tarefas sejam realizados em até duas telas.|
+
+|Q03M01|Taxa de casos de uso de gamificação que são realizados em até 3 telas|
+|---|---|
+|Objetivo da medição|Conhecer a porcentagem de casos de usos relacionados à gamificação que são realizados em até 2 telas.|
+|Fórmula da obtenção|**TCG = CG3t/CG**. Onde: TCG é a taxa de casos de usos de gamificação que são realizados em até 3 telas; CG3t é o número de casos de usos de gamificação que são realizados em até 3 telas; CG é o número total de casos de usos de gamificação.|
+|Escala de medição|Racional|
+|Coleta|**Responsável**: Equipe de design; **Procedimentos**: Contagem dos casos de uso relacionados à gamificação; Contagem do número de telas necessárias para a realização de cada UC da gamificação.|
+|Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisar o valor TCG obtido.|
+|Meta|Fazer com que 90% dos UC relacionados à gamificação sejam realizados em até três telas.|
+
+|Q04M01|Taxa de casos de uso que dão feedback ao usuário|
+|---|---|
+|Objetivo da medição|Conhecer a porcentagem de casos de uso que dão feedback ao usuário.|
+|Fórmula da obtenção|**TFB = CFB/UC**. Onde: TFB é a taxa de casos de usos que dão feedbacks ao usuário; CFB é o número de casos de usos que dão feedbacks ao usuário; UC é o número total de casos de usos do sistema.|
+|Escala de medição|Racional|
+|Coleta|**Responsável**: Equipe de design; **Procedimentos**: Contagem dos casos de uso que dão feedback ao usuário; Contagem do número de casos de uso do sistema.|
+|Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisar o valor TFB obtido.|
+|Meta|Fazer com que 85% dos UC dêem feedback ao usuário.|
+
+|Q05M01|Grau de satisfação em relação à facilidade de uso|
+|---|---|
+|Objetivo da medição|Conhecer o grau de satisfação do usuário em relação à facilidade de uso do sistema|
+|Fórmula da obtenção|SFU|
+|Escala de medição|Inteiro|
+|Coleta|**Responsável**: Equipe de design; **Procedimentos**: Perguntar ao usuário o seu grau de satisfação em relação à facilidade do uso do sistema.|
+|Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisfaçãar o valor SFU obtido.|
+|Meta|Fazer com que SFU seja de, no mínimo, 4 pontos. SFU = 1 a 5, onde: 5 é completamente satisfeito e 1 é completamente insatisfeito.|
+
+|Q06M01|Grau de satisfação em relação à interface|
+|---|---|
+|Objetivo da medição|Conhecer o grau de satisfação do usuário em relação à interface do sistema|
+|Fórmula da obtenção|SFI|
+|Escala de medição|Inteiro|
+|Coleta|**Responsável**: Equipe de design; **Procedimentos**: Perguntar ao usuário o seu grau de satisfação em relação à interface do sistema.|
+|Análise|**Responsável**: Equipe de design; **Procedimentos**: Analisfaçãar o valor SFI obtido.|
+|Meta|Fazer com que SFI seja de, no mínimo, 4 pontos. SFI = 1 a 5, onde: 5 é completamente satisfeito e 1 é completamente insatisfeito.|
+
 **Usability Metric for Mobile Application: A Goal Question Metric (GQM) Approach**. Hussain, Azham. Ferneley, Elaine. University of Salford, United Kingdom. 2008.
