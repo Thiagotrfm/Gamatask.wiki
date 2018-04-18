@@ -104,4 +104,4 @@ O GQM é praticado para a obtenção de o quê deverá ser medido, auxiliando na
 
 **¹ Usability Metric for Mobile Application: A Goal Question Metric (GQM) Approach**. Hussain, Azham. Ferneley, Elaine. University of Salford, United Kingdom. 2008.
 
-**²Extension of Pacmad model for usability evaluation metrics using goal question metrics (GQM) approach**. Ashraf, Saleh. Roesnita, Binti Isamil. Norasikin, Binti Fabil. Universiti Sains Isalm Malaysia. 2015.
+**² Extension of Pacmad model for usability evaluation metrics using goal question metrics (GQM) approach**. Ashraf, Saleh. Roesnita, Binti Isamil. Norasikin, Binti Fabil. Universiti Sains Isalm Malaysia. 2015.
