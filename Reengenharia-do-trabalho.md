@@ -84,6 +84,9 @@ Assim como descrito por Mayhew¹, a intenção não é fazer mímica dos process
 <a name="diagrama"></a><a name="2."></a>
 # Diagrama
 
+## Versão 2
+![diagrama2](https://imgur.com/pVkqgVp.png)
+
 ## Versão 1
 ![diagrama1](https://imgur.com/bqfMU4u.png)
 
