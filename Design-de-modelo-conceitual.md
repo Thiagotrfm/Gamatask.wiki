@@ -107,6 +107,11 @@ As principais telas ou “estados” do sistema são:
 
 Ao fim do processo de design do modelo conceitual do projeto, tivemos a elaboração de três principais telas onde todos os processos serão executados. Foram desenvolvidos modelos conceituais para os nossos dois contextos: aplicação funcionando em um computador desktop e aplicação funcionando em um smartphone.
 
+Nas telas abaixo temos vários tipos de elementos:
+* Botão vermelho: Localização atual na aplicação
+* Botão branco: Link que leva para outra página
+* Botão preto: Retorna à última página visitada
+
 ## Desktop
 
 ![](https://i.imgur.com/4gNc6UW.png)
