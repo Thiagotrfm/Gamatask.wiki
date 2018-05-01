@@ -143,4 +143,6 @@ Imagem 6: Página para a apresentação da loja no contexto mobile
   
 ² MAYHEW, D. J. **The Usability Engineering Lifecycle: A Practitioner’s Handbook for User Interface Design**. 1st. ed. San Francisco, CA, USA: Morgan Kaufmann Publishers Inc., 1999. 
 
+³ THE SINGLE PAGE INTERFACE MANIFESTO. ITSNAT. Disponível em: \< http://itsnat.sourceforge.net/php/spim/spi_manifesto_en.php >. Acesso em: 18 abr. 2018.
+
 BIAS, R. G.; MAYHEW, D. J. (EDS.). **Cost-justifying usability: an update for an Internet age**. 2nd ed ed. Amsterdam ; Boston: Morgan Kaufman, 2005.  
