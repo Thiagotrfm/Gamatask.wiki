@@ -99,7 +99,8 @@ As principais telas ou “estados” do sistema são:
 
 * Visitar loja
 
-        A partir da sidebar, o usuário poderá clicar em um botão para ser redirecionado a uma loja, onde poderá visualizar seu conteúdo. 
+	A partir da sidebar, o usuário poderá clicar em um botão para ser redirecionado a uma loja, onde poderá visualizar seu conteúdo.
+
 
 <a name="documentacao"></a><a name="9."></a>
 # Documentação gerada
