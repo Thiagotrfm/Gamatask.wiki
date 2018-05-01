@@ -78,7 +78,7 @@ Assim como descrito por Mayhew¹, a intenção não é fazer mímica dos process
 
 **_Refino (18/04/2018):_** Durante a fase de Design de modelos conceituais, durante a especificação de produtos e processos, surgiu a necessidade de atualizar a reengenharia do trabalho com o processo de “tarefa”. Além disso, o diagrama de reengenharia deveria ser atualizado para comportar o novo produto e sua hierarquia deveria ser otimizada.
 
-**_Refino (23//04/2018):_** Nas atividades que envolvem edição dos campos de algum objeto, percebeu-se a confirmação do usuário raramente seria necessária. Logo, o campo poderia ser salvo automaticamente assim que o usuário terminasse a edição, com a opção de retornar a alteração feita, como na remoção.
+**_Refino (23/04/2018):_** Nas atividades que envolvem edição dos campos de algum objeto, percebeu-se a confirmação do usuário raramente seria necessária. Logo, o campo poderia ser salvo automaticamente assim que o usuário terminasse a edição, com a opção de retornar a alteração feita, como na remoção.
 
 
 <a name="diagrama"></a><a name="2."></a>
