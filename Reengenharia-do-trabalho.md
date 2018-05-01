@@ -3,20 +3,20 @@
 1. [Sumário](#sumario)
 2. [Introdução](#intro)
 3. [Reengenharia](#reengenharia)
-4. [Validação](#check)
+4. [Validação e refino](#check)
 5. [Diagrama](#diagrama)
 6. [Referências](#ref)
 
 <a name="intro"></a><a name="2."></a>
 # Introdução
 
-De acordo com a Mayhew (1999), algumas vezes a atividade de reengenharia do trabalho será considerado mais como engenharia do que reengenharia, porque o sistema web irá várias vezes realizar o trabalho de forma diferente do que os usuários fariam. Por exemplo, o usuário que utilizava anotações no papel para verificar o tempo de estudo para cada atividade terá que executar atividades diferentes no sistema para realizar a mesma tarefa.
+De acordo com Mayhew², algumas vezes a atividade de reengenharia do trabalho será considerado mais como engenharia do que reengenharia, porque o sistema web irá várias vezes realizar o trabalho de forma diferente do que os usuários fariam. Por exemplo, o usuário que utilizava anotações no papel para verificar o tempo de estudo para cada atividade terá que executar atividades diferentes no sistema para realizar a mesma tarefa.
 
-Outras vezes, o usuário não irão realizar um trabalho específico, mas sim algo muito similar, que pode ser foco para a atividade de análise contextual de tarefas¹. Então, é possível descobrir como uma atividade está sendo executada, quebrá-la em partes e utilizar as ideias presentes para fazer a reengenharia.
+Outras vezes, o usuário não irão realizar um trabalho específico, mas sim algo muito similar, que pode ser foco para a atividade de análise contextual de tarefas². Então, é possível descobrir como uma atividade está sendo executada, quebrá-la em partes e utilizar as ideias presentes para fazer a reengenharia.
 
 Essa fase possui como foco pegar os dados obtidos na fase de análise de requisitos e refinar as tarefas de forma que elas alcancem os objetivos de usabilidade propostos e que elas utilizem da melhor forma possível o poder a automação de processos.
 
-Assim como descrito por Mayhew (2005)², a intenção não é fazer mímica dos processos já existentes na organização, nem forçar os usuários a aprender novas formas de realizar o seu trabalho. Deve ser criada uma aplicação e interface de usuário que busque equilibrar esses lados.
+Assim como descrito por Mayhew¹, a intenção não é fazer mímica dos processos já existentes na organização, nem forçar os usuários a aprender novas formas de realizar o seu trabalho. Deve ser criada uma aplicação e interface de usuário que busque equilibrar esses lados.
 
 <a name="reengenharia"></a><a name="2."></a>
 # Reengenharia
@@ -28,7 +28,7 @@ Assim como descrito por Mayhew (2005)², a intenção não é fazer mímica dos 
   * Deverá ser evitado a poluição de cadastro de dados.
 
 ### Editar prova:
-* Sequência: Acessar a lista de provas -> Selecionar prova -> Clicar no botão “Editar” -> Editar os campos necessários -> Selecionar o botão “Salvar”
+* Sequência: Acessar a lista de provas -> Selecionar prova -> Clicar no botão “Editar” -> Editar os campos necessários -> Ao sair do campo, as alterações são salvas
 * Observações sobre o sistema:
   * Ao selecionar a prova, o sistema já deverá permitir que o usuário edite os dados da prova, evitando assim uma nova interface somente para a edição dos dados. O botão de “salvar” só deverá se tornar disponível caso o usuário tenha feito alguma alteração no sistema.
 
@@ -46,7 +46,7 @@ Assim como descrito por Mayhew (2005)², a intenção não é fazer mímica dos 
   * É uma boa ideia sugerir brevemente ao usuário uma edição mais profunda ao clicar em editar, já que a atividade será criada apenas com informações básicas.
 
 ### Editar trabalho:
-* Sequência: Acessar lista de trabalhos -> Seleciona trabalho desejado -> Editar os campos desejados -> Clicar no botão “Salvar”
+* Sequência: Acessar lista de trabalhos -> Seleciona trabalho desejado -> Editar os campos desejados -> Ao sair do campo, as alterações são salvas
 * Observações sobre o sistema:
   * Mesmos princípios do “editar prova”.
 
@@ -56,10 +56,30 @@ Assim como descrito por Mayhew (2005)², a intenção não é fazer mímica dos 
 * Observações sobre o sistema:
   * Mesmos princípios do “remover prova”.
 
-<a name="check"></a><a name="2."></a>
-# Validação
+## Tarefa
+### Adicionar tarefa:
+* Sequência: Clicar no botão “Adicionar trabalho” -> Seleciona o dia e o horário da entrega final -> Preenche os dados necessários (Descrição, Disciplina) -> Clica no botão “Salvar”
+* Observações sobre o sistema:
+  * Mesmos princípios da edição de trabalhos e provas
 
-Em desenvolvimento.
+### Editar tarefa:
+* Sequência: Acessar lista de tarefas -> Seleciona tarefa desejada -> Editar os campos desejados -> Ao sair do campo, as alterações são salvas automaticamente
+* Observações sobre o sistema:
+  * Mesmos princípios da edição de trabalhos e provas
+
+### Remover tarefa:
+* Sequência 1: Acessar lista de tarefas -> Arrastar para a esquerda o trabalho desejada -> Tarefa removida
+* Sequência 2: Acessar lista de tarefas -> Selecionar tarefa desejada -> Clicar no botão “Remover” -> Tarefa removida
+* Observações sobre o sistema:
+  * Mesmos princípios da remoção de trabalhos e provas
+
+<a name="check"></a><a name="2."></a>
+# Validação e refino
+
+**_Refino (18/04/2018):_** Durante a fase de Design de modelos conceituais, durante a especificação de produtos e processos, surgiu a necessidade de atualizar a reengenharia do trabalho com o processo de “tarefa”. Além disso, o diagrama de reengenharia deveria ser atualizado para comportar o novo produto e sua hierarquia deveria ser otimizada.
+
+**_Refino (23//04/2018):_** Nas atividades que envolvem edição dos campos de algum objeto, percebeu-se a confirmação do usuário raramente seria necessária. Logo, o campo poderia ser salvo automaticamente assim que o usuário terminasse a edição, com a opção de retornar a alteração feita, como na remoção.
+
 
 <a name="diagrama"></a><a name="2."></a>
 # Diagrama
