@@ -21,6 +21,14 @@ Este documento tem o objetivo de definir o processo de avaliação de modelos co
 
 Um protótipo em papel permite que a interação entre o usuário e o sistema seja simulada. Isto permite que uma maior quantidade de aspectos do sistema seja analisada por meio de uma avaliação. Levando em consideração os objetivos de usabilidade definidos para o projeto, os objetivos da avaliação por prototipação em papel são verificar se o sistema possibilita ao usuário navegar por suas funcionalidades sem se perder, verificar se há algum obstáculo ou barreira para que o usuário utilize as principais funcionalidades do sistema e verificar se a falta de conhecimento sobre as tecnologias por trás do funcionamento do sistema afeta negativamente a utilização do mesmo.
 
+|Avaliação|Tarefa|
+|---|---|
+|Preparação|<ul><li>Definir tarefas a serem executadas pelos participantes</li><li>Criar protótipos em papel da interface</li><li>Definir o perfil dos participantes e recrutá-los</li><li>Executar um teste piloto</li></ul>|
+|Coleta de dados|<ul><li>Cada participante deve executar a avaliação em momentos distintos</li><li>Os participantes não podem ter contato prévio com os protótipos em papel</li><li>Cada participante deve executar de forma livre as ações selecionadas a eles</li><li>Cada participante deve expressar verbalmente seus pensamentos durante a avaliação</li></ul>|
+|Interpretação|<ul><li>O avaliador deve anotar fatos relevantes (i.e. problemas, soluções)</li><li>O avaliador deve realizar alterações necessárias no protótipo para solucionar problemas simples</li></ul>|
+|Consolidação dos Resultados|<ul><li>Solucionar problemas detectados</li><li>Desenvolver possíveis melhorias identificadas</li></ul>|
+|Relato dos Resultados|<ul><li>Documentar avaliação em formato de relatório</li></ul>|
+
 <a name="aval"></a><a name="4."></a>
 # Avaliações
 
