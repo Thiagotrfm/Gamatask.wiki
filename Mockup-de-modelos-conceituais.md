@@ -8,6 +8,20 @@
 <a name="intro"></a><a name="2."></a>
 # Introdução
 
+Com base nas novas informações criadas na etapa anterior, de desenvolvimento dos modelos conceituais, essa nova etapa tem o objetivo de criar os mockups do sistema com base nos modelos conceituais elaborados. Os mockups irão representar ideias em alto-nível de organização funcional e navegação.
+
+De acordo com Mayhew¹, os mockups irão servir para dar suporte à avaliação dos modelos conceituais. Os mockups dos modelos conceituais devem incluir apenas pequenas partes representativas das funcionalidades do produto. O foco não é projetar as funcionalidades por completo.
+
+Serão utilizados mockups feitos pela técnica de prototipagem de papel. De acordo com o livro The Guide To Prototyping (UXPin), utilizar protótipos de papel traz vantagens para o processo de design do produto, já que é possível rápidas interações, baixos custos e fácil documentação. Além disso, é possível utilizar a técnica de brainstorm com a equipe, para resolver problemas encontrados durante a prototipagem.
+
+Mayhew², em suas notas para web, diz que em pequenos sistemas web pode-se pular essa etapa do processo de engenharia de usabilidade e conduzir a avaliação interativa e redesign apenas após os três níveis de design forem concluídos. Em sistemas web complexos, o ciclo de vida continua de forma padrão.
+
+Jerry Cao, em seu artigo Paper Prototyping: The 10-Minute Practical Guide, cita várias dicas para o processo de design dos protótipos de papel, entre elas:
+Prototipar a versão mobile primeiro: Devido ao espaço limitado da tela, será mais difícil priorizar o conteúdo que será apresentado na tela. Após criar o design para dispositivos móveis, fazer a escala para outras telas maiores é mais fácil.
+Um sketch por tela: Não importa o tamanho ou complexidade da tela, deverá ser feito um sketch.
+
+Além disso, as telas tentarão se adequar aos princípios KISS (Keep It Simple and Straightfoward)³, o que significa que elas devem ser projetadas o mais simples possível, evitando overhead de design de complexidade desnecessária.
+
 <a name="mockup"></a><a name="3."></a>
 # Mockups das funcionalidades e telas identificadas
 
