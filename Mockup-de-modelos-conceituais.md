@@ -24,6 +24,49 @@ Além disso, as telas tentarão se adequar aos princípios KISS (Keep It Simple 
 
 <a name="mockup"></a><a name="3."></a>
 # Mockups das funcionalidades e telas identificadas
+## Mobile
+Já desenvolvido
+
+## Desktop
+### Home
+Sem tarefas:
+![home_sem_tarefas](https://imgur.com/pfeSPq5.png)
+
+Com tarefas:
+![home_tarefas](https://imgur.com/me25ciz.png)
+
+### Tarefas
+Visualizar geral:
+![visualizar_geral](https://imgur.com/gSGpg8h.png)
+
+Buscar -> Sem resultados:
+![busca_sem_resultados](https://imgur.com/hlHKspe.png)
+
+Adicionar nova:
+![nova_tarefa](https://imgur.com/6zDy4E3.png)
+
+Adicionar nova -> Date Picker:
+![date_picker](https://imgur.com/2sNkXkJ.png)
+
+Vizualizar geral -> Remover (Sequência 1):
+![remover_seq_1](https://imgur.com/HE630nS.png)
+
+Vizualizar geral -> Remover (Sequência 2):
+![remover_seq_2](https://imgur.com/2la7ASA.png)
+
+### Prova
+Adicionar prova:
+![prova](https://imgur.com/pVMCPt7.png)
+
+### Loja / Gamificação:
+Loja:
+![loja](https://imgur.com/M58ayZZ.png)
+
+Meus itens:
+![meus_itens](https://imgur.com/m3LRNsg.png)
+
+
+
 
 <a name="ref"></a><a name="4."></a>
 # Referências
