@@ -28,6 +28,29 @@ Além disso, as telas tentarão se adequar aos princípios KISS (Keep It Simple 
 Já desenvolvido
 
 ## Desktop
+
+### Home
+Sem tarefas:
+![home_sem_tarefas](https://i.imgur.com/mEhBP1M.jpg)
+
+Com tarefas:
+![home_tarefas](https://i.imgur.com/3LJhQqL.jpg)
+
+### Tarefas
+Visualizar geral:
+![visualizar_geral](https://i.imgur.com/73FWC98.jpg)
+
+Adicionar nova:
+![adicionar_nova](https://i.imgur.com/MfLt5fQ.jpg)
+
+Adicionar nova -> Data Picker:
+![adicionar_nova_data](https://i.imgur.com/B1haIJj.jpg)
+
+Adicionar nova -> Hora:
+![]()
+Adicionar nova -> Disciplina:
+Adicionar nova -> Check-list:
+
 ### Home
 Sem tarefas:
 ![home_sem_tarefas](https://imgur.com/pfeSPq5.png)
