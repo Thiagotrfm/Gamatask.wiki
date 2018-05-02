@@ -25,9 +25,6 @@ Além disso, as telas tentarão se adequar aos princípios KISS (Keep It Simple 
 <a name="mockup"></a><a name="3."></a>
 # Mockups das funcionalidades e telas identificadas
 ## Mobile
-Já desenvolvido
-
-## Desktop
 
 ### Home
 Sem tarefas:
@@ -47,9 +44,26 @@ Adicionar nova -> Data Picker:
 ![adicionar_nova_data](https://i.imgur.com/B1haIJj.jpg)
 
 Adicionar nova -> Hora:
-![]()
+![adicionar_nova_hora](https://i.imgur.com/I1ccYGi.jpg)
+
 Adicionar nova -> Disciplina:
+![adicionar_nova_disciplina](https://i.imgur.com/mvBc1bS.jpg)
+
 Adicionar nova -> Check-list:
+![adicionar_nova_checklist](https://i.imgur.com/cnsCvXS.jpg)
+
+Deletando tarefa:
+![deletando](https://i.imgur.com/xgQQu8u.jpg)
+
+Tarefa deletada:
+![tarefa_deletada](https://i.imgur.com/UF11Lxd.jpg)
+
+### Loja/Gamificação
+
+Loja:
+![loja](https://i.imgur.com/iBLjQIb.jpg)
+
+## Desktop
 
 ### Home
 Sem tarefas:
