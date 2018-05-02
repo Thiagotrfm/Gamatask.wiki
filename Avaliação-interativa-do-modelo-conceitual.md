@@ -32,14 +32,14 @@ Um protótipo em papel permite que a interação entre o usuário e o sistema se
 <a name="aval"></a><a name="4."></a>
 # Avaliações
 
-De acordo com Deborah J. Mayhew, em sites e aplicações relativamente simples pode ser mais prático combinar os três níveis do processo de design em um nível só, onde o Design do Modelo Conceitual, Padrões de Design de Telas e Design Detalhada da Interface do Usuário são todas desenvolvidas em sequência, antes de qualquer processo de avaliação. Então, teremos um único processo de design e avaliação, que estender-se-á por todos os três níveis.
+De acordo com Deborah J. Mayhew¹ (p. 249) , em sites e aplicações relativamente simples pode ser mais prático combinar os três níveis do processo de design em um nível só, onde o Design do Modelo Conceitual, Padrões de Design de Telas e Design Detalhada da Interface do Usuário são todas desenvolvidas em sequência, antes de qualquer processo de avaliação. Então, teremos um único processo de design e avaliação, que estender-se-á por todos os três níveis.
 
 Levando em consideração o número pequenos de telas que nossa aplicação tem, a equipe chegou à conclusão de que seguiremos a orientação dada pela autora, fazendo uma avaliação que atenderá todos os três níveis de design.
 
 <a name="ref"></a><a name="5."></a>
 # Referências
   
-MAYHEW, D. J. **The Usability Engineering Lifecycle: A Practitioner’s Handbook for User Interface Design**. 1st. ed. San Francisco, CA, USA: Morgan Kaufmann Publishers Inc., 1999. 
+¹ MAYHEW, D. J. **The Usability Engineering Lifecycle: A Practitioner’s Handbook for User Interface Design**. 1st. ed. San Francisco, CA, USA: Morgan Kaufmann Publishers Inc., 1999. 
 
 BIAS, R. G.; MAYHEW, D. J. (EDS.). **Cost-justifying usability: an update for an Internet age**. 2nd ed ed. Amsterdam ; Boston: Morgan Kaufman, 2005.  
 
