@@ -5,27 +5,53 @@
 
 ---
 
-### 1. Análise de Requisitos  
-  
-- [Perfis de Usuário](https://github.com/Thiagotrfm/Gamatask/wiki/Perfis-de-usuário)  
-- [Análise de Tarefas](https://github.com/Thiagotrfm/Gamatask/wiki/An%C3%A1lise-de-Tarefas)  
-- [Restições da Plataforma](https://github.com/Thiagotrfm/Gamatask/wiki/Restri%C3%A7%C3%B5es-da-Plataforma)
-- [Princípios Gerais de Design](https://github.com/Thiagotrfm/Gamatask/wiki/Princ%C3%ADpios-Gerais-de-Design)
-- [Objetivos de Usabilidade](https://github.com/Thiagotrfm/Gamatask/wiki/Defini%C3%A7%C3%A3o-dos-Objetivos-de-Usabilidade)
-  
+### 1. Análise de Requisitos
+
+<details>
+<summary>Etapas</summary>
+<ul>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Perfis-de-usuário">Perfis de Usuário</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/An%C3%A1lise-de-Tarefas">Análise de Tarefas</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Restri%C3%A7%C3%B5es-da-Plataforma">Restrições da Plataforma</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Princ%C3%ADpios-Gerais-de-Design">Princípios Gerais de Design</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Defini%C3%A7%C3%A3o-dos-Objetivos-de-Usabilidade">Objetivos de Usabilidade</a></li>
+</ul>
+</details>  
+
 ---  
   
 ### 2. Design, Desenvolvimento e Testes
-#### Nível 1
-- [Reengenharia do trabalho](https://github.com/Thiagotrfm/Gamatask/wiki/Reengenharia-do-trabalho)
-- [Design de modelo conceitual](https://github.com/Thiagotrfm/Gamatask/wiki/Design-de-modelo-conceitual)
-- [Mockup de modelos conceituais](https://github.com/Thiagotrfm/Gamatask/wiki/Mockup-de-modelos-conceituais)
-- [Avaliação interativa do modelo conceitual](https://github.com/Thiagotrfm/Gamatask/wiki/Avalia%C3%A7%C3%A3o-interativa-do-modelo-conceitual)
 
-#### Nível 2
+<details>
+<summary>Nível 1</summary>
+<ul>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Reengenharia-do-trabalho">Reengenharia do trabalho</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Design-de-modelo-conceitual">Design de modelo conceitual</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Mockup-de-modelos-conceituais">Mockup de modelos conceituais</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Princ%C3%ADpios-Gerais-de-Design">Princípios Gerais de Design</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Avalia%C3%A7%C3%A3o-interativa-do-modelo-conceitual">Avaliação interativa do modelo conceitual</a></li>
+</ul>
+</details>
 
-#### Nível 3
+<details>
+<summary>Nível 2</summary>
+<ul>
+<li><a href="">Padrões de design de tela</a></li>
+<li><a href="">Prototipagem dos padrões de design de tela</a></li>
+<li><a href="">Avaliação interativa dos padrões de design de tela</a></li>
+<li><a href="">Desenvolvimento do guia de estilo</a></li>
+</ul>
+</details>
+
+<details>
+<summary>Nível 3</summary>
+</details>
 
 ---  
-  
+
 ### 3. Instalação e feedback
+
+<details>
+<summary>Etapas</summary>
+<br>
+</details>
