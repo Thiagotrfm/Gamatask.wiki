@@ -28,7 +28,6 @@
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Reengenharia-do-trabalho">Reengenharia do trabalho</a></li>
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Design-de-modelo-conceitual">Design de modelo conceitual</a></li>
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Mockup-de-modelos-conceituais">Mockup de modelos conceituais</a></li>
-<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Princ%C3%ADpios-Gerais-de-Design">Princípios Gerais de Design</a></li>
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Avalia%C3%A7%C3%A3o-interativa-do-modelo-conceitual">Avaliação interativa do modelo conceitual</a></li>
 </ul>
 </details>
