@@ -2,7 +2,7 @@
   
 - [Visão](https://github.com/Thiagotrfm/Gamatask/wiki/Vis%C3%A3o-Geral)  
 - [Guia de Estilo](https://github.com/Thiagotrfm/Gamatask/wiki/Guia-de-Estilo)
-
+- [Cronograma (Google Drive)](https://tinyurl.com/ycpdcaed)
 ---
 
 ### 1. Análise de Requisitos
