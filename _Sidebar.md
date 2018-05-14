@@ -36,7 +36,7 @@
 <summary>Nível 2</summary>
 <ul>
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Padr%C3%B5es-de-design-de-tela">Padrões de design de tela</a></li>
-<li><a href="">Prototipagem dos padrões de design de tela</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Prototipagem-dos-padr%C3%B5es-de-design-de-tela">Prototipagem dos padrões de design de tela</a></li>
 <li><a href="">Avaliação interativa dos padrões de design de tela</a></li>
 <li><a href="">Desenvolvimento do guia de estilo</a></li>
 </ul>
