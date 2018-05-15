@@ -3,11 +3,11 @@
 1. [Sumário](#sumario)
 2. [Introdução](#intro)
 3. [Objetivos](#obj)
-4. [Planejamento](#plan)
-4.1. [Usuários](#usr)
-4.2. [Preparação](#prep)
-4.3. [Execução](#exe)
-4.4. [Documentação e Análise de Resultados](#doc)
+4. [Planejamento](#plan)  
+4.1. [Usuários](#usr)  
+4.2. [Preparação](#prep)  
+4.3. [Execução](#exe)  
+4.4. [Documentação e Análise de Resultados](#doc)  
 5. [Referências](#ref)
 
 <a name="intro"></a><a name="2."></a>
