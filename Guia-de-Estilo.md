@@ -78,7 +78,10 @@ Umas das vantagens de utilizar a tipografia do framework é que o tamanho das fo
 
 ### 3.3 Símbolos
 
-Os símbolos e ícones que serão utilizados no sistema serão fornecidos pelo Font Awesome (https://fontawesome.com/), uma plataforma gratuita e simples de símbolos que podem ser facilmente adicionados ao sistema.
+Os símbolos e ícones que serão utilizados no sistema serão fornecidos pelo [Font Awesome](https://fontawesome.com/), uma plataforma gratuita e simples de símbolos que podem ser facilmente adicionados ao sistema. Os ícones fornecidos não irão sofrer alterações.
+
+Agradecemos aos envolvidos pelo desenvolvimento desses ícones. 
+Acesse a licença de uso: https://fontawesome.com/license
 
 ![](https://imgur.com/IGVfD4H.jpg)
 
