@@ -18,6 +18,8 @@ Para aplicações Web que são relativamente simples, desde que o processo de de
 # Atualizações no guia de estilo
 
 * Adição da licença do Font Awesome
+* Adição de novas fontes
+* Descrição de uso das famílias de fontes
 
 <a name="ref"></a><a name="4."></a>
 # Referências
