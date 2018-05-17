@@ -35,7 +35,30 @@ Acredita-se que apenas essas três funcionalidades são capazes de exercitar efe
 
 ## Versão mobile
 
-_EM DESENVOLVIMENTO_
+### Tela principal
+Home
+<img src="https://i.imgur.com/oINjKYC.png">
+
+### Prova
+Prova - Visualização/Edição/Remoção
+<img src="https://i.imgur.com/b5ZPQIY.png">
+
+Prova - Criação de provas
+<img src="https://i.imgur.com/4nYPE4z.png">
+
+Prova - Criação de provas - Date picker
+<img src="https://i.imgur.com/tX3B9Fy.png">
+
+Prova - Criação de provas - Time picker
+<img src="https://i.imgur.com/EW5QjJM.png">
+
+### Loja
+
+Loja - Menu de compras
+<img src="https://i.imgur.com/ZOAxhSQ.png">
+
+Loja - Meus itens
+<img src="https://i.imgur.com/p58Dz5r.png">
 
 ## Versão desktop
 ### Tela principal
