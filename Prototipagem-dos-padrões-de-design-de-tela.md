@@ -36,29 +36,35 @@ Acredita-se que apenas essas três funcionalidades são capazes de exercitar efe
 ## Versão mobile
 
 ### Tela principal
-Home
-<img src="https://i.imgur.com/oINjKYC.png">
+
+<img src="https://i.imgur.com/oINjKYC.png" height="665" width="400">
 
 ### Prova
 Prova - Visualização/Edição/Remoção
-<img src="https://i.imgur.com/b5ZPQIY.png">
+
+<img src="https://i.imgur.com/b5ZPQIY.png" height="665" width="400">
 
 Prova - Criação de provas
-<img src="https://i.imgur.com/4nYPE4z.png">
+
+<img src="https://i.imgur.com/4nYPE4z.png" height="665" width="400">
 
 Prova - Criação de provas - Date picker
-<img src="https://i.imgur.com/tX3B9Fy.png">
+
+<img src="https://i.imgur.com/tX3B9Fy.png" height="665" width="400">
 
 Prova - Criação de provas - Time picker
-<img src="https://i.imgur.com/EW5QjJM.png">
+
+<img src="https://i.imgur.com/EW5QjJM.png" height="665" width="400">
 
 ### Loja
 
 Loja - Menu de compras
-<img src="https://i.imgur.com/ZOAxhSQ.png">
+
+<img src="https://i.imgur.com/ZOAxhSQ.png" height="665" width="400">
 
 Loja - Meus itens
-<img src="https://i.imgur.com/p58Dz5r.png">
+
+<img src="https://i.imgur.com/p58Dz5r.png" height="665" width="400">
 
 ## Versão desktop
 ### Tela principal
