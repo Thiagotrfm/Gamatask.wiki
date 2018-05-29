@@ -46,7 +46,7 @@
 <summary>Nível 3</summary>
 <ul>
 <li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Design-detalhado-de-interfaces-de-usu%C3%A1rio">Design detalhado de interfaces de usuário</a></li>
-<li><a href="">Avaliação iterativa dos designs detalhados</a></li>
+<li><a href="https://github.com/Thiagotrfm/Gamatask/wiki/Avalia%C3%A7%C3%A3o-Iterativa-dos-Designs-Detalhados">Avaliação iterativa dos designs detalhados</a></li>
 </ul>
 </details>
 
