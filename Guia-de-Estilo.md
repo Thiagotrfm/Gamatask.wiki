@@ -70,11 +70,31 @@ Ao clicar em "Adicionar nova tarefa" uma janela é aberta para que os dados da t
 
 ### 3.2 Tipografia
 
-A tipografia que será utilizada no sistema será a fornecida pelo framework CSS Milligram. No caso, é utilizada a família de fontes Roboto, criada por Christian Robertson e fornecido pelo Google.
+Foram definidas duas famílias de fontes para a utilização no sistema Gamatask: Roboto e Open Sans.
 
-Umas das vantagens de utilizar a tipografia do framework é que o tamanho das fontes utiliza a nova unidade de medida do CSS3 “rem”, que se adapta de acordo com o tamanho os itens em que está inserida, como se fosse porcentagens.
+A principal fonte no sistema é da família Roboto, e suas variações indicam qual melhor tipo de informação aquele texto representa. A fonte já está inclusa no framework CSS Milligram, que será utilizado. Umas das vantagens de utilizar a tipografia do framework é que o tamanho das fontes utiliza a nova unidade de medida do CSS3 “rem”, que se adapta de acordo com o tamanho os itens em que está inserida, como se fosse porcentagens.
 
+A Open Sans é usada exclusivamente para _input_ de dados pelo usuário. Por exemplo, em campos onde o usuário pode digitar informações, a fonte que é mostrada no campo é a Open Sans (Regular).
+
+#### Roboto - CSS Milligram
 ![](https://imgur.com/w5EGGoM.jpg)
+
+Usos:
+* **Botões:** Regular
+* **Indicação de localização:** Italic
+    * **Nível de localização anterior:** Use opacidade 50%
+* **Apresentação de informações:** Light Italic
+*** Descrição de tarefas/provas/trabalhos:** Medium
+* **Descrição de barras da gamificação:** Regular
+* **Descrição dos campos de input:** Medium
+
+#### Open Sans
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Open_Sans_sample.svg/396px-Open_Sans_sample.svg.png)
+
+Fonte: [Wikipedia](https://en.wikipedia.org/wiki/File:Open_Sans_sample.svg)
+
+Usos:
+* **Entrada de dados:** Regular
 
 ### 3.3 Símbolos
 
@@ -92,7 +112,6 @@ A paleta de cores que será utilizada nas interfaces do sistema foi obtida por d
 ![](https://coolors.co/export/png/292f36-3e92cc-b5d6b2-fffacc-fefcfd)
 
 As cores foram definidas por meio de seus respectivos códigos hexadecimais, HSL (Hue, Saturation, Lightness) e RGB (Red, Green, Blue), o que facilita durante o processo de desenvolvimento das interfaces.
-
 
 * Hexadecimais:
    * Preto: 292f36

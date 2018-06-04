@@ -35,7 +35,71 @@ Acredita-se que apenas essas três funcionalidades são capazes de exercitar efe
 
 ## Versão mobile
 
+### Tela principal
+
+<img src="https://i.imgur.com/oINjKYC.png" height="665" width="400">
+
+### Prova
+Prova - Visualização/Edição/Remoção
+
+<img src="https://i.imgur.com/b5ZPQIY.png" height="665" width="400">
+
+Prova - Criação de provas
+
+<img src="https://i.imgur.com/4nYPE4z.png" height="665" width="400">
+
+Prova - Criação de provas - Date picker
+
+<img src="https://i.imgur.com/tX3B9Fy.png" height="665" width="400">
+
+Prova - Criação de provas - Time picker
+
+<img src="https://i.imgur.com/EW5QjJM.png" height="665" width="400">
+
+### Loja
+
+Loja - Menu de compras
+
+<img src="https://i.imgur.com/ZOAxhSQ.png" height="665" width="400">
+
+Loja - Meus itens
+
+<img src="https://i.imgur.com/p58Dz5r.png" height="665" width="400">
+
 ## Versão desktop
+### Tela principal
+Home - Sem tarefas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Home1.png">
+
+Home - Com tarefas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Home2.png">
+
+### Prova
+Prova - Sem provas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas1.png">
+
+Prova - Com provas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas2.png">
+
+Prova - Edição/Remoção
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas3.png">
+
+Prova - Criação de provas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas4.png">
+
+Prova - Criação de provas - Seleção de matéria
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas5.png">
+
+Prova - Criação de provas - Date picker
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Provas6.png">
+
+### Loja
+
+Loja - Menu de compras
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Loja.png">
+
+Loja - Meus itens
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level2/desktop/Loja_itens.png">
 
 <a name="ref"></a><a name="5."></a>
 # Referências
