@@ -21,29 +21,43 @@ O design detalhado das telas deve incluir detalhes como²:
 
 <a name="proto"></a><a name="5."></a>
 # Design detalhado das interfaces
+O desenvolvimento dos protótipos foram auxiliados pela ferramenta Adobe XD (Versão 8.0.22 - Starter).
 
 ## Mobile
+O protótipo completo pode ser acessado pelo link a seguir: [Protótipo Mobile Nível 3 - v1]()
 
-__EM DESENVOLVIMENTO.__
+**Home**
+
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/mobile/home.png">
+
+**Tarefas**
+
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/mobile/tarefas.png">
+
+**Loja**
+
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/mobile/loja.png">
 
 ## Desktop
-
-O desenvolvimento do protótipo em sua versão desktop foi feita utilizando a ferramenta Adobe XD (Versão 8.0.22 - Starter).
 O protótipo completo pode ser acessado pelo link a seguir: [Protótipo Desktop Nível 3 - v1]()
 
 _**OBS:** No protótipo, as funcionalidades de "Trabalho" não foram desenvolvidas por serem extremamente semelhantes as funcionalidades de "Prova"._
 
 ### Imagens
-Home
+**Home**
+
 <img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/home.png">
 
-Tarefas
+**Tarefas**
+
 <img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/tarefas.png">
 
-Provas
+**Provas**
+
 <img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/provas.png">
 
-Loja
+**Loja**
+
 <img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/loja.png">
 
 <a name="ref"></a><a name="5."></a>
