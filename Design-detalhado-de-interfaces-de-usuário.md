@@ -28,7 +28,23 @@ __EM DESENVOLVIMENTO.__
 
 ## Desktop
 
-__EM DESENVOLVIMENTO.__
+O desenvolvimento do protótipo em sua versão desktop foi feita utilizando a ferramenta Adobe XD (Versão 8.0.22 - Starter).
+O protótipo completo pode ser acessado pelo link a seguir: [Protótipo Desktop Nível 3 - v1]()
+
+_**OBS:** No protótipo, as funcionalidades de "Trabalho" não foram desenvolvidas por serem extremamente semelhantes as funcionalidades de "Prova"._
+
+### Imagens
+Home
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/home.png">
+
+Tarefas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/tarefas.png">
+
+Provas
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/provas.png">
+
+Loja
+<img src="https://raw.githubusercontent.com/wiki/Thiagotrfm/Gamatask/images/level3/desktop/loja.png">
 
 <a name="ref"></a><a name="5."></a>
 # Referências
