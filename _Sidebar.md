@@ -54,7 +54,4 @@
 
 ### 3. Instalação e feedback
 
-<details>
-<summary>Etapas</summary>
-<br>
-</details>
+- [Feedback do usuário](https://github.com/Thiagotrfm/Gamatask/wiki/Feedback-do-usu%C3%A1rio)
