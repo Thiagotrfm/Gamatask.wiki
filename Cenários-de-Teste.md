@@ -9,6 +9,8 @@
 
 * Cenário 1: Adicionar prova
 
+No primeiro contato com a aplicação, os usuários buscam conhecê-la por inteiro. Acabam, inevitavelmente, se distraindo na execução da primeira atividade "Adicionar prova", navegando pelas abas da aplicação. Após a ambientalização ser realizada, eles executam a atividade sem dificuldades. Apesar do tempo médio alto, não foram identificados problemas da interface do usuário. São realizadas duas mudanças de telas durante a execução dessa atividade.
+
 |Usuário|Tempo de execução da tarefa|
 |---|---|
 |1|00:28.29|
@@ -18,6 +20,8 @@
 |5|00:15.12|
 
 * Cenário 2: Visualizar prova
+
+Diferente da primeira atividade, onde o usuário tenta conhecer toda a aplicação, nessa tarefa eles foram mais concisos. Com o tempo médio baixo, essa atividade atinge um ótimo nível de satisfação. Ela é realizada através de apenas uma mudança de tela.
 
 |Usuário|Tempo de execução da tarefa|
 |---|---|
@@ -29,6 +33,8 @@
 
 * Cenário 3: Editar prova
 
+Assim como a atividade anterior, a atividade de editar tarefa também foi realizada de maneira rápida, com duas mudanças de tela. Em alguns casos houve demora pois o usuário simulava digitar os dados. Isso será melhorado para a próxima bateria de testes.
+
 |Usuário|Tempo de execução da tarefa|
 |---|---|
 |1|00:07.37|
@@ -38,6 +44,8 @@
 |5|00:15.63|
 
 * Cenário 4: Remover prova
+
+Alguns usuário tiveram dificuldades na identificação do botão para apagar uma atividade. Ele era confundido frequentemente com o botão "voltar". Isso fez com que os usuários já conhecessem o objetivo do botão antes desse cenário. Mesmo assim, os usuários reclamaram do visual do botão.
 
 |Usuário|Tempo de execução da tarefa|
 |---|---|
@@ -49,6 +57,8 @@
 
 * Cenário 5: Comprar item
 
+Os usuário tiveram, em média, facilidade em encontrar a loja e comprar o item. O usuário número 4 se distraiu com a loja, desvirtuando do teste. Esse tipo de comportamento será repreendido nos próximos testes, a fim de aumentar a precisão.
+
 |Usuário|Tempo de execução da tarefa|
 |---|---|
 |1|00:09.13|
@@ -58,6 +68,8 @@
 |5|00:05.54|
 
 * Cenário 6: Equipar personagem
+
+Os usuários também não tiveram dificuldades ao executar essa atividade. Ela é realizada com duas transições de telas.
 
 |Usuário|Tempo de execução da tarefa|
 |---|---|
