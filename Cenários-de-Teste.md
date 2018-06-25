@@ -13,11 +13,11 @@ No primeiro contato com a aplicação, os usuários buscam conhecê-la por intei
 
 |Usuário|Tempo de execução da tarefa|
 |---|---|
-|1|00:28.29|
-|2|00:23.93|
-|3|00:26.36|
-|4|00:57.03|
-|5|00:15.12|
+|1|00:12.66|
+|2|00:07.76|
+|3|00:15.38|
+|4|00:18.59|
+|5|00:11.68|
 
 * Cenário 2: Visualizar prova
 
@@ -69,12 +69,12 @@ Os usuário tiveram, em média, facilidade em encontrar a loja e comprar o item.
 
 * Cenário 6: Equipar personagem
 
-Os usuários também não tiveram dificuldades ao executar essa atividade. Ela é realizada com duas transições de telas.
+Os usuários tiveram dificuldades ao executar essa atividade. Ela é realizada com três transições de telas. Muitos deles acharam que a funcionalidade estava escondida demais.
 
 |Usuário|Tempo de execução da tarefa|
 |---|---|
-|1|00:12.66|
-|2|00:07.76|
-|3|00:15.38|
-|4|00:18.59|
-|5|00:11.68|
+|1|00:28.29|
+|2|00:23.93|
+|3|00:26.36|
+|4|00:57.03|
+|5|00:15.12|
